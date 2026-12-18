@@ -1,30 +1,23 @@
----
-layout: overviewlayout
-title: airTEXT Resources
----
+# Welcome to the Guide for Developers
 
-# airTEXT Resources
+## Introduction 
+This guide provides the information needed to quickly connect to the available airTEXT data services. It is intended for developers, GIS users and system integrators who are familiar with web services. 
 
-Guidance and materials for organisations working with airTEXT to promote the service or display airTEXT forecasts.
+## About airTEXT
 
----
+airTEXT is a free service for the public providing air pollution alerts by email, text message, and voicemail and 3-day forecasts of air quality, pollen, UV and temperature across Greater London, Surrey and parts of Essex. airTEXT is an independent service, operated by Cambridge Environmental Research Consultants (CERC) Ltd in partnership with a consortium made up of representatives from all the member local authorities, the GLA, UK Health Security Agency and the Environment Agency. The airTEXT Consortium is chaired by Islington Council.
 
-## <a href="promotion" aria-label="View the Promotional Materials"><img src="/favicon.ico" alt="" width="28"  height="28"> Promotional Materials</a>    
+## Available Services 
 
-Resources to help councils, partner organisations and others raise awareness of airTEXT and promote the service to their communities.
+The following data access methods are available: 
 
-Browse materials for use in communications, publications and other outreach activities.
+| Service | Purpose | Suitable for |
+| ------- | ------- | ------------ |
+| [REST API](forecast.md) | Access numerical forecast data programmatically | Developers, integrations |
+| [WMS](wms.md) | View map layers on desktop GIS or web | GIS users, mapping applications |
+| [WCS](wcs.md) | Download raster data | GIS users, analysts |
 
-[**Browse Promotional Materials →**](promotion)
+## Data Update Schedule
 
----
-
-## <a href="display" aria-label="View the Display Board Guide"><img src="/favicon.ico" alt="" width="28"  height="28"> Digital Signage</a> 
-
-Guidance for GP surgeries and other  settings wishing to display airTEXT forecasts on digital signage.
-
-Learn how to display forecast information for patients and visitors.
-
-[**View Digital Signage →**](display)
-
+The data is updated regularly.  Twice a day, a full data update is performed using the latest forecast data for three days.  The morning update provides data for the current day and the next two days.  The evening update provides data for the next three days.  The current day's data is also updated every 2 hours, taking into account the latest monitoring data.
 
