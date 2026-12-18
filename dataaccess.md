@@ -1,8 +1,3 @@
----
-redirect_from:
-  - /index
----
-
 # Welcome to the Guide for Developers
 
 ## Introduction 
