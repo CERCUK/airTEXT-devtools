@@ -27,7 +27,7 @@ This URL provides access to our web service, allowing digital signage to show li
 
 ## Query parameters
 
-The display is configured using URL query parameters, allowing the geographical zone and screen orientation to be specified.
+The display is configured using URL query parameters, allowing the geographical zone to be specified.
 
 ### Zone
 
@@ -40,22 +40,6 @@ Use the <code>zone</code> query parameter to select the geographical zone for wh
 #### Available values:
 
 <code>Central London, North London, South London, East London, West London, Barnet, Bexley, Brent, Camden, Chelmsford, City of London, Colchester, Croydon, Ealing, Elmbridge, Enfield, Epsom and Ewell, Greenwich, Guildford, Hackney, Hammersmith and Fulham, Haringey, Harrow, Havering, Hillingdon, Hounslow, Islington, Kensington and Chelsea, Kingston upon Thames, Lambeth, Lewisham, Maldon, Merton, Mole Valley, Newham, Redbridge, Reigate and Banstead, Richmond upon Thames, Runnymede, Southwark, Spelthorne, Surrey Heath, Sutton, Tandridge, Tower Hamlets, Waltham Forest, Wandsworth, Waverley, Westminster, Woking</code>
-
-### Orientation (optional)
-
-By default, the display uses landscape orientation. No orientation parameter is required for standard landscape screens.
-
-An optional orientation query parameter is available for installations that require portrait display output.
-
-#### Example:
-
-<code>https://airtext-jcd-display.onrender.com/?zone=Lambeth&orientation=portrait</code>
-
-#### Available values:
-
-<code>portrait, landscape</code>
-
-**NOTE:** Most users can omit this parameter. Use orientation=portrait only where the display installation requires the image to be rotated 90&deg; counter-clockwise.
 
 ## Using the display with digital signage
 The display URL can be added to a compatible digital signage system as a web page or browser-based content item.
